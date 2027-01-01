@@ -2,6 +2,7 @@
 <html lang="hu">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aurysi Lélek Kártyák</title>
   <style>
     body {
@@ -56,7 +57,7 @@
       margin-top: 25px;
       font-size: 1.15em;
       color: #333;
-      white-space: pre-wrap; /* Megőrzi a sortöréseket */
+      white-space: pre-wrap;
       text-align: left;
       max-width: 700px;
       margin-left: auto;
@@ -72,19 +73,18 @@
     .info-section {
       margin-top: 40px;
       padding: 20px;
-      background-color: #e0f2f7; /* Világoskék háttér */
+      background-color: #e0f2f7;
       border-radius: 10px;
       max-width: 800px;
       margin-left: auto;
       margin-right: auto;
       text-align: left;
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-      /* Ezzel rejtjük el alapból */
-      display: none; 
+      display: none;
     }
 
     .info-section.visible {
-      display: block; /* Ezzel tesszük láthatóvá */
+      display: block;
     }
 
     .info-section p {
@@ -114,7 +114,7 @@
   <button onclick="drawCard()">Kártya Húzása</button>
   <button id="respeakButton" onclick="respeakCard()" style="display:none;">Újra felolvasás</button>
   <button onclick="toggleInfo()">Segítség a hangfelolvasással</button>
-  
+
   <div id="cardDisplay"></div>
   <div id="cardText"></div>
 
@@ -124,43 +124,43 @@
 
     <h3>Android telefonon:</h3>
     <ul>
-      <li>**Böngésző megnyitása:** Ha a linket egy chat alkalmazásban (pl. Messenger) kaptad, ne ott nyisd meg! Keresd az opciót, hogy **"Megnyitás Chrome-ban"** vagy "Megnyitás a böngészőben", és ott próbáld meg. Az alkalmazások beépített böngészői gyakran nem támogatják a hangfelolvasást.</li>
-      <li>**Szövegfelolvasó motor beállítása:**
+      <li><strong>Böngésző megnyitása:</strong> Ha a linket egy chat alkalmazásban (pl. Messenger) kaptad, ne ott nyisd meg! Keresd az opciót, hogy <strong>"Megnyitás Chrome-ban"</strong> vagy "Megnyitás a böngészőben", és ott próbáld meg. Az alkalmazások beépített böngészői gyakran nem támogatják a hangfelolvasást.</li>
+      <li><strong>Szövegfelolvasó motor beállítása:</strong>
         <ol>
-          <li>Menj a telefon **Beállítások** menüjébe (fogaskerék ikon).</li>
-          <li>Keresd meg a **"Rendszer"**, **"Nyelv és bevitel"** vagy **"Kisegítő lehetőségek"** menüpontot.</li>
-          <li>Ezen belül keresd a **"Szövegfelolvasás kimenet"** vagy **"TTS beállítások"** opciót.</li>
-          <li>Győződj meg róla, hogy a **"Google szövegfelolvasó motor"** van kiválasztva alapértelmezettként.</li>
-          <li>A motor melletti fogaskerék ikonra kattintva ellenőrizd a **"Hangadatok telepítése"** menüben, hogy a **"Magyar" nyelv** le van-e töltve. Ha nem, töltsd le.</li>
-          <li>Teszteld a hangot a **"Példaszöveg meghallgatása"** funkcióval (ha van ilyen).</li>
+          <li>Menj a telefon <strong>Beállítások</strong> menüjébe (fogaskerék ikon).</li>
+          <li>Keresd meg a <strong>"Rendszer"</strong>, <strong>"Nyelv és bevitel"</strong> vagy <strong>"Kisegítő lehetőségek"</strong> menüpontot.</li>
+          <li>Ezen belül keresd a <strong>"Szövegfelolvasás kimenet"</strong> vagy <strong>"TTS beállítások"</strong> opciót.</li>
+          <li>Győződj meg róla, hogy a <strong>"Google szövegfelolvasó motor"</strong> van kiválasztva alapértelmezettként.</li>
+          <li>A motor melletti fogaskerék ikonra kattintva ellenőrizd a <strong>"Hangadatok telepítése"</strong> menüben, hogy a <strong>"Magyar" nyelv</strong> le van-e töltve. Ha nem, töltsd le.</li>
+          <li>Teszteld a hangot a <strong>"Példaszöveg meghallgatása"</strong> funkcióval (ha van ilyen).</li>
         </ol>
       </li>
-      <li>**Böngésző engedélyek (Chrome):**
+      <li><strong>Böngésző engedélyek (Chrome):</strong>
         <ol>
           <li>Nyisd meg a Chrome böngészőt.</li>
-          <li>Koppints a jobb felső sarokban lévő három pontra (Menü) > **Beállítások**.</li>
-          <li>Görgess le a **"Webhelybeállítások"** vagy "Webhelybeállítások" menüpontig.</li>
-          <li>Keresd meg a **"Hang"** vagy **"Automatikus lejátszás"** beállítást, és győződj meg róla, hogy engedélyezve van.</li>
+          <li>Koppints a jobb felső sarokban lévő három pontra (Menü) &gt; <strong>Beállítások</strong>.</li>
+          <li>Görgess le a <strong>"Webhelybeállítások"</strong> menüpontig.</li>
+          <li>Keresd meg a <strong>"Hang"</strong> vagy <strong>"Automatikus lejátszás"</strong> beállítást, és győződj meg róla, hogy engedélyezve van.</li>
         </ol>
       </li>
     </ul>
 
     <h3>Windows számítógépen (Chrome böngészővel):</h3>
     <ul>
-      <li>**Böngésző frissítése:** Győződj meg róla, hogy a Chrome a legfrissebb verzió.</li>
-      <li>**Hangbeállítások ellenőrzése a Windowsban:**
+      <li><strong>Böngésző frissítése:</strong> Győződj meg róla, hogy a Chrome a legfrissebb verzió.</li>
+      <li><strong>Hangbeállítások ellenőrzése a Windowsban:</strong>
         <ol>
-          <li>Nyomd meg a **Windows gombot + I** a Beállítások megnyitásához.</li>
-          <li>Menj az **"Idő és nyelv"** > **"Nyelv és régió"** (vagy régebbi Windows-on "Beszed") menüpontra.</li>
-          <li>Keresd meg a **"Beszéd"** részt, és győződj meg róla, hogy a magyar nyelv telepítve van és kiválasztva. Szükség esetén telepítsd a magyar "hangcsomagot".</li>
+          <li>Nyomd meg a <strong>Windows gombot + I</strong> a Beállítások megnyitásához.</li>
+          <li>Menj az <strong>"Idő és nyelv"</strong> &gt; <strong>"Nyelv és régió"</strong> (vagy régebbi Windows-on "Beszéd") menüpontra.</li>
+          <li>Keresd meg a <strong>"Beszéd"</strong> részt, és győződj meg róla, hogy a magyar nyelv telepítve van és kiválasztva. Szükség esetén telepítsd a magyar "hangcsomagot".</li>
         </ol>
       </li>
-      <li>**Böngésző engedélyek (Chrome):**
+      <li><strong>Böngésző engedélyek (Chrome):</strong>
         <ol>
           <li>Nyisd meg a Chrome böngészőt.</li>
-          <li>Kattints a jobb felső sarokban lévő három pontra > **Beállítások**.</li>
-          <li>Bal oldalon válaszd az **"Adatvédelem és biztonság"** > **"Webhelybeállítások"** menüpontot.</li>
-          <li>Görgess le, és kattints a **"További tartalmi beállítások"** > **"Hang"** (vagy "Automatikus lejátszás") menüpontra.</li>
+          <li>Kattints a jobb felső sarokban lévő három pontra &gt; <strong>Beállítások</strong>.</li>
+          <li>Bal oldalon válaszd az <strong>"Adatvédelem és biztonság"</strong> &gt; <strong>"Webhelybeállítások"</strong> menüpontot.</li>
+          <li>Görgess le, és kattints a <strong>"További tartalmi beállítások"</strong> &gt; <strong>"Hang"</strong> (vagy "Automatikus lejátszás") menüpontra.</li>
           <li>Győződj meg róla, hogy az "Engedélyezze a webhelyeknek a hang lejátszását" opció van kiválasztva.</li>
           <li>A "Viselkedés" részben, ha szerepel ott ez az oldal, ellenőrizd, hogy nincs-e "letiltva".</li>
         </ol>
@@ -177,8 +177,8 @@
       4: "Víz. Alapjelentés: Érzelem, bőség, tisztulás. Az élet esszenciája. Érzelmi-energetikai szint: A benned hullámzó érzések most felerősödhetnek. A víz gyengéden ringat vagy eláraszt – hallgasd meg a lelked. Cselekvési tanács: Engedd meg magadnak a sírást, a lazítást, a gyógyulást. Ne zárd el a folyamatot – minden könny egy felszabadulás.",
       5: "Fém. Alapjelentés: Siker, aratás, érettség, stabilitás – de néha túlzott kontroll is. Érzelmi-energetikai szint: Most erőd van. Összeszedettség, koncentráció, fegyelem – de nem mindenhez kell vasakarat. Cselekvési tanács: Légy tudatos az értékeidre. Hálával fogadd a sikereket, de ne zárd le magad a spontaneitás elől.",
       6: "Fa. Alapjelentés: Növekedés, teremtés, kibontakozás. Érzelmi-energetikai szint: Belső hajtásaid most erősödnek – alkotnál, tanulnál, nyílnál. De lehet, hogy a türelmetlenség is veled van. Cselekvési tanács: Tartsd szem előtt: a fának idő kell a növekedéshez. Lépésről lépésre haladj, ne siettesd, ami még bimbó.",
-      7: "Börtön. Alapjelentés: Bezártság, korlátozás, lelki gát, elfojtás. Érzelmi-energetikai szint: Korlátozod magad – vagy valami kívülről akadályoz? Az igazi kulcs belül van. Cselekvési tanács: Ne félj megnézni a zárat – gyakran csak egy döntés választ el a szabadulástól.", 
-      8: "Halál. Alapjelentés: Vég, átalakulás, elengedés, új kezdet. Érzelmi-energetikai szint: Valami mélyen benned véget ér – de nem üresség jön, hanem átalakulás. A régi meghal, hogy az új megszülessen. Cselekvési tanács: Engedd el, amit már nem szolgál. Most nem küzdeni, hanem átváltozni kell.", 
+      7: "Börtön. Alapjelentés: Bezártság, korlátozás, lelki gát, elfojtás. Érzelmi-energetikai szint: Korlátozod magad – vagy valami kívülről akadályoz? Az igazi kulcs belül van. Cselekvési tanács: Ne félj megnézni a zárat – gyakran csak egy döntés választ el a szabadulástól.",
+      8: "Halál. Alapjelentés: Vég, átalakulás, elengedés, új kezdet. Érzelmi-energetikai szint: Valami mélyen benned véget ér – de nem üresség jön, hanem átalakulás. A régi meghal, hogy az új megszülessen. Cselekvési tanács: Engedd el, amit már nem szolgál. Most nem küzdeni, hanem átváltozni kell.",
       9: "Gyermek. Alapjelentés: Ártatlanság, őszinteség, újrakezdés, születés. Érzelmi-energetikai szint: A belső gyermeked hangja erősebb lehet most. Vágy az egyszerűségre, tiszta kapcsolódásra. Cselekvési tanács: Engedd meg magadnak az őszinteséget és a játékot. Ne bonyolítsd túl, ami szívből jön.",
       10: "Doktor. Alapjelentés: Gyógyulás, problémamegoldás, önreflexió. Érzelmi-energetikai szint: Testi-lelki jelzés. Valami figyelmet kér benned – belül vagy kívül. Cselekvési tanács: Vizsgáld meg, hol van benned egyensúlytalanság. Ne halogasd a gyógyulás útját – akár egy beszélgetés, akár egy változás révén.",
       11: "Temető. Alapjelentés: Lezárás, veszteség, békére lelés. Érzelmi-energetikai szint: A múlt súlya már nem fér a jelenbe. De a gyász megengedése hozza el a békét. Cselekvési tanács: Ne tartsd bent. Írd ki, sírd ki, engedd el. Akkor tud elcsendesedni, ha elbúcsúzol.",
@@ -188,44 +188,43 @@
       15: "Hulló falevél. Alapjelentés: Múlt, búcsú, elengedés, szorongás. Érzelmi-energetikai szint: Valami visszahúz. Egy emlék, veszteség vagy bűntudat akadályoz. Cselekvési tanács: Ne cipeld, amit már nem tudsz megváltoztatni. A levél hullása is a természet rendje.",
       16: "Ellenség. Alapjelentés: Árulás, kétszínűség, belső konfliktus, önszabotázs. Érzelmi-energetikai szint: Valaki vagy valami akadályoz – kívül vagy belül. Vizsgálj meg minden gyanút! Cselekvési tanács: Ne engedd, hogy a bizalmatlanság vezessen. Inkább ismerd fel, ki vagy mi nem őszinte.",
       17: "Homokóra. Alapjelentés: Idő, sors, türelem, várakozás, ciklus. Érzelmi-energetikai szint: Az idő sürgethet – vagy épp késlekedni látszik. De a ritmus most fontosabb, mint a gyorsaság. Cselekvési tanács: Légy jelen a mostban. Figyelj, mikor jön az igazi pillanat a lépésre.",
-      18: "Hajó. Alapjelentés: Utazás, áramlás, új kezdet, távolság. Érzelmi-energetikai szint: Útra kelsz – belül vagy kívül. Lehet, hogy búcsúzol, lehet, hogy új világba hajózol. Cselekvési tanács: Bízz a mozgásban. Az áramlás most visz valahová – csak ne hagyd el a kormányt.",
+      18: "Hajó. Alapjelentés: Utazás, áramlás, új kezdet, távolság. Érzelmi-energetikai szint: Útra kelsz – belül vagy kívül. Lehet, hogy búcsúzol, lehet, hogy új világba hajózol. Cselekvési tanács: Bízz a mozgásban. Az áramlás most visz valahová – csak ne hagyd el a kormányt."
     };
 
-    let currentCardText = ""; // Tárolja az utoljára kihúzott kártya szövegét
+    let currentCardText = "";
     const infoSection = document.getElementById("infoSection");
 
     function drawCard() {
-      // Bezárja a beállítási útmutatót, ha nyitva van
       if (infoSection.classList.contains("visible")) {
         infoSection.classList.remove("visible");
       }
 
       const drawnNumber = Math.floor(Math.random() * 18) + 1;
-      const imageSource = drawnNumber + '.png'; // Feltételezve, hogy a képek a gyökérkönyvtárban vannak
-      currentCardText = cardMeanings[drawnNumber]; // Elmentjük a szöveget
+      const imageSource = drawnNumber + '.png';
+      currentCardText = cardMeanings[drawnNumber];
 
       document.getElementById("cardDisplay").innerHTML =
         '<img src="' + imageSource + '" alt="Kártya Képe">';
 
       document.getElementById("cardText").innerText = currentCardText;
-      document.getElementById("respeakButton").style.display = "inline-block"; // Mutatjuk az újra felolvasás gombot
+      document.getElementById("respeakButton").style.display = "inline-block";
 
       speakText(currentCardText);
     }
 
     function respeakCard() {
-      if (currentCardText) { // Csak akkor olvassa újra, ha van elmentett szöveg
+      if (currentCardText) {
         speakText(currentCardText);
       }
     }
 
     function speakText(text) {
       if ('speechSynthesis' in window) {
-        window.speechSynthesis.cancel(); // Előző felolvasás leállítása
+        window.speechSynthesis.cancel();
 
         const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = 'hu-HU'; // Magyar nyelv beállítása
-        
+        utterance.lang = 'hu-HU';
+
         window.speechSynthesis.speak(utterance);
       } else {
         console.warn("A beszédszintézis nem támogatott ebben a böngészőben.");
@@ -233,15 +232,14 @@
       }
     }
 
-    // Hangok betöltése a speech synthesis service-től (fontos a hang kiválasztásához)
-    window.speechSynthesis.onvoiceschanged = () => {
-      // Ez a függvény akkor fut le, amikor a böngésző betöltötte a hangokat.
-      // Esetleg itt lehetne beállítani az utterance.voice-t, ha több hang közül kell választani.
-    };
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        // A hangok betöltése után itt választható ki adott hang, ha szükséges.
+      };
+    }
 
-    // Új funkció a beállítási útmutató megjelenítéséhez/elrejtéséhez
     function toggleInfo() {
-      infoSection.classList.toggle("visible"); // Hozzáadja/elveszi a 'visible' osztályt
+      infoSection.classList.toggle("visible");
     }
   </script>
 </body>
